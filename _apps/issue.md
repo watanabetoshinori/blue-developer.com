@@ -10,7 +10,7 @@ icon: /assets/images/apps/issue/icon.png
 # The icon image already includes its own shape (and translucent edges), so the page backs it with white instead of rounding it like a flat icon.
 icon_shaped: true
 order: 1
-app_store_url:  # e.g. https://apps.apple.com/app/id0000000000
+app_store_url: https://apps.apple.com/app/id6804162394
 screenshots: []
 features:
   - title: Twice a day
