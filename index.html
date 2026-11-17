@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign apps = site.apps | sort: "order", "last" %}
+{% assign apps = site.apps | where_exp: "app", "app.listed != false" | sort: "order", "last" %}
 <header class="home-header">
   <h1 class="display">{{ site.title | replace: "Blue", '<span class="accent">Blue</span>' }}</h1>
 </header>
