@@ -8,6 +8,7 @@ taglines:
   - Fold it. Keep watching.
 icon: /assets/images/apps/foldplayer/icon.png
 order: 3
+app_store_url: https://apps.apple.com/app/id6842333610
 screenshots: []
 features:
   - title: Whole picture at any angle
