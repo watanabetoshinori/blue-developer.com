@@ -16,8 +16,6 @@ screenshots: []
 features:
   - title: Files stay where they are
     description: Open files and whole folders from the Files app and edit them in place. Unsaved text is still there the next time you open the app.
-  - title: Your text stays your text
-    description: No smart quotes, no autocorrection, no reformatting. Line endings and encodings stay as they were.
   - title: Made for code
     description: Syntax highlighting for more than 30 languages, search across a whole folder, and previews of Markdown, HTML, SVG, and CSV.
   - title: Yours to adjust
