@@ -1,10 +1,10 @@
 ---
 # The file name (tttte) becomes the URL: /tttte/
 title: TTTTE
-description: The text editor your iPhone and iPad should have come with.
+description: A text editor that is as simple as it gets, and as customizable as you want.
 # Shown one after another under the app name, in this order. `description` is still used on the home page and in search results.
 taglines:
-  - The text editor your iPhone and iPad should have come with.
+  - A text editor that is as simple as it gets, and as customizable as you want.
   - Open it and start typing.
 icon: /assets/images/apps/tttte/icon.png
 # The icon image already includes its own shape, so the page follows that shape instead of rounding it like a flat icon.
